@@ -10,7 +10,7 @@ export const profile = {
   description:
     'Sehyun Choi is a machine learning researcher interested in language models, multimodal AI, and dependable model behavior.',
   introduction:
-    'I work on LLM and VLMs (Video!), with a focus on making their capabilities more grounded, reliable, and useful.',
+    'I work on LLM and VLMs (Video!), with a focus on the interface of perception and intelligence & scalable training methods.',
 };
 
 export const socialLinks = [
@@ -27,24 +27,17 @@ export const socialLinks = [
 export const researchAreas = [
   {
     number: '01',
-    title: 'Video Language Models',
-    description: 'Building Pegasus - a foundational video language model.',
+    title: 'Perception-Intelligence Interface',
+    description: 'Always focused on the interface between X and intelligence; X can be factual knowledge or perception.',
     links: [
       { label: 'Pegasus 1.5 release', href: 'https://www.twelvelabs.io/blog/introducing-pegasus-1-5' },
+      { label: 'Knowledge Grounding paper', href: 'https://aclanthology.org/2023.emnlp-main.867/' },
     ],
   },
   {
     number: '02',
-    title: 'Knowledge grounding',
-    description: 'Connecting generated answers to evidence and reducing unsupported claims.',
-    links: [
-      { label: 'KCTS paper', href: 'https://aclanthology.org/2023.emnlp-main.867/' },
-    ],
-  },
-  {
-    number: '03',
-    title: 'Training Efficiency',
-    description: 'From efficient transfer learning across architecture to distributed GPU training optimization.',
+    title: 'Scalability',
+    description: 'At the end of the day, deep learning should aspire to be scalable. Scalability assumes many things: from efficient transfer learning (even across architecture) to distributed GPU training optimization.',
     links: [
       { label: 'Cross-Architecture Transfer Learning paper', href: 'https://arxiv.org/abs/2404.02684' },
       { label: 'FlashAttention-4 blog', href: 'https://www.twelvelabs.io/ko/blog/cutting-edge-isn%E2%80%99t-plug-and-play' },

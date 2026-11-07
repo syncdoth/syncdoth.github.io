@@ -1,22 +1,21 @@
 ---
 title: Research
-description: Questions I explore across language models, grounded generation, generalization, and world models.
+description: Questions I explore across perception-intelligence interface & scalability.
 ---
 
-My work sits across natural language processing, multimodal AI, and trustworthy machine learning. I am especially interested in language models: how to adapt their behavior at inference time, ground them in evidence, and understand the limits of their reasoning. I also care about the engineering that makes large-scale model training practical.
+My work sits across natural language processing, multimodal AI, and trustworthy machine learning. The overarching themes that connects them are "perception-intelligence interface" and "scalability".
 
-## Inference-time optimization
 
-Language models are increasingly capable, but their behavior depends strongly on the properties of their training data. No dataset can be perfect, so models will always learn some undesirable attributes. I am interested in inference-time adaptation: controllable generation and constrained modeling methods that steer a model toward explicit goals without requiring a new training run.
+## Perception-Intelligence Interface
 
-## Knowledge grounding
+I use the term perception a bit sparingly. I'm using perception to mean external information, like factual knowledge or sensory input. Conceptually, language models are great reasoners, but they lack the ability to perceive directly. Injecting knowledge / information or sensory inputs are in essence, the same thing -- injecting perceptive information external to the reasoner.
+I'm most interested in the interface between them. If the interface is inadequate, the reasoner will either ignore perception or overtrust perception. How do we design an interface that
+has enough information bandwidth so that it can support rich information flow, but have enough bottleneck to reduce noise of imperfect perception?
 
-Hallucination, or confabulation, remains a central challenge for generative AI. Reference-grounded generation is one important direction for making AI systems safer and more dependable. My work explores ways to use retrieved knowledge during decoding, while checking whether generated content remains supported by that knowledge.
+## Scalability
 
-## Compositional generalization
-
-Human language has “infinite uses of finite means.” People combine a finite set of concepts and operations to create new possibilities. I am interested in whether current language models can compose familiar knowledge in the same way, and in how their ability to generalize changes when tasks require combinations they did not see during training.
-
-## Related work
-
-See the [publication list](/publications/) for papers related to these questions.
+At the same time, I'm interested in contributing toward scalability. This means multiple things:
+- The obvious: increasing model / data / test-time compute. But to achieve this, we need:
+- more efficient training.
+- more directions to scale test-time compute.
+- tighter experiment iteration loops.
