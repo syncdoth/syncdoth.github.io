@@ -3,10 +3,15 @@
 \usepackage[T1]{fontenc}
 \usepackage{newtxtext}
 \usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[normalem]{ulem}
 \usepackage{hyperref}
 \usepackage{microtype}
-\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={Resume - Sehyun Choi},pdfauthor={Sehyun Choi}}
-\pagestyle{plain}
+\definecolor{navy}{HTML}{002FA7}
+\hypersetup{colorlinks=true,allcolors=navy,pdftitle={Resume - Sehyun Choi},pdfauthor={Sehyun Choi}}
+\let\hrefwithlinkcolor\href
+\renewcommand{\href}[2]{\hrefwithlinkcolor{#1}{\uline{#2}}}
+\pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{1.2em}
@@ -54,6 +59,7 @@
 \job{NucleusAI}{U.S., Remote}{Research Intern}{09/2023 - 07/2024}
 \begin{itemize}
   \item Implemented from scratch a high-inference-speed language model based on the Retentive Network architecture and pretrained it with scalable training techniques such as zero-redundant data parallelism, pipeline parallelism, and tensor parallelism across multi-GPU and multi-node systems.
+  \item Led a \href{https://huggingface.co/NucleusAI/RetNet-1B-Hybrid-XATL}{open-source research} on cross-architecture transfer learning, where pretrained representations and weights from donor architecture were transferred to a more efficient architecture (RetNet) and accelerated pretraining by 2.5x.
 \end{itemize}
 \job{Naver Corporation}{South Korea}{Machine Learning Research Intern (Papago)}{12/2021 - 02/2022}
 \begin{itemize}
@@ -61,11 +67,11 @@
   \item Improved fine-tuning efficiency by selecting informative data based on corpus statistics, pretrained MT Transformer output uncertainty, and the model's sentence encoder representations.
   \item Identified uncertainty, representativeness, and diversity as essential aspects of Active Learning data selection, and devised metrics to quantify them.
 \end{itemize}
-\job{KAIST Artificial Intelligence (AI) Lab}{South Korea}{Summer Research Intern}{07/2021 - 08/2021}
-\begin{itemize}
-  \item Supported a language model detoxification project by researching eXplainable AI methods to detect potentially offensive concepts captured in language models and ablate them.
-  \item Proposed a novel framework for detecting offensive concepts in language models from non-offensive sentences.
-\end{itemize}
+% \job{KAIST Artificial Intelligence (AI) Lab}{South Korea}{Summer Research Intern}{07/2021 - 08/2021}
+% \begin{itemize}
+%   \item Supported a language model detoxification project by researching eXplainable AI methods to detect potentially offensive concepts captured in language models and ablate them.
+%   \item Proposed a novel framework for detecting offensive concepts in language models from non-offensive sentences.
+% \end{itemize}
 % \job{HKUST Undergraduate Research Opportunity Program (UROP)}{Hong Kong}{Student Researcher (\href{https://github.com/HKUST-KnowComp/CSKB-Population}{project})}{02/2021 - 12/2021}
 % \begin{itemize}
 %   \item Developed novel methods using Graph Neural Networks (GNNs) and pretrained language models (PTLMs) on Commonsense Knowledge Graphs (CKGs), achieving significant improvement over previous baselines in the CKG Population task.
@@ -79,14 +85,18 @@
 \end{itemize}
 
 \sectiontitle{PUBLICATIONS}
+\textbf{AbsInstruct: Eliciting Abstraction Ability from LLMs through Explanation Tuning with Plausibility Estimation}\\[-1.5pt]
+\textit{ACL 2024 Main Conference} | \href{https://aclanthology.org/2024.acl-long.55/}{https://aclanthology.org/2024.acl-long.55/}\par
+\textbf{AbsPyramid: Benchmarking the Abstraction Ability of Language Models with a Unified Entailment Graph}\\[-1.5pt]
+\textit{NAACL 2024 Findings} | \href{https://aclanthology.org/2024.findings-naacl.252/}{https://aclanthology.org/2024.findings-naacl.252/}\par
 \textbf{KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level Hallucination Detection}\\[-1.5pt]
 \textit{EMNLP 2023 Main Conference} | \href{https://arxiv.org/abs/2310.09044}{arxiv.org/abs/2310.09044}\par
-\textbf{AbsPyramid: Benchmarking the Abstraction Ability of Language Models with a Unified Entailment Graph}\\[-1.5pt]
-\textit{Arxiv Preprint} | \href{https://arxiv.org/abs/2311.09174}{arxiv.org/abs/2311.09174}\par
-\textbf{CKBP v2: An Expert-Annotated Evaluation Set for Commonsense Knowledge Base Population}\\[-1.5pt]
-\textit{Arxiv Preprint} | \href{https://arxiv.org/abs/2304.10392}{arxiv.org/abs/2304.10392}\par
 \textbf{Benchmarking Commonsense Knowledge Base Population with an Effective Evaluation Dataset}\\[-1.5pt]
-\textit{EMNLP 2021 Main Conference} | DOI: \href{https://doi.org/10.18653/v1/2021.emnlp-main.705}{10.18653/v1/2021.emnlp-main.705}
+\textit{EMNLP 2021 Main Conference} | DOI: \href{https://doi.org/10.18653/v1/2021.emnlp-main.705}{10.18653/v1/2021.emnlp-main.705}\par
+\textbf{Parameter-Efficient Checkpoint Merging via Metrics-Weighted Averaging}\\[-1.5pt]
+\textit{Arxiv Preprint} | \href{https://arxiv.org/abs/2504.18580}{https://arxiv.org/abs/2504.18580}\par
+\textbf{Cross-Architecture Transfer Learning for Linear-Cost Inference Transformers}\\[-1.5pt]
+\textit{Arxiv Preprint} | \href{https://arxiv.org/abs/2404.02684}{https://arxiv.org/abs/2404.02684} | \href{https://huggingface.co/NucleusAI/RetNet-1B-Hybrid-XATL}{Open weights on HF}\par
 
 \sectiontitle{AWARD \& CERTIFICATE}
 \job{Naver Clova AI Rush 2021 \& 2022}{South Korea}{2nd place in Unknown Document Classification (2022) and Smart Grammar Editor (2021)}{2021, 2022}
